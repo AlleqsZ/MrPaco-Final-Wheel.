@@ -1,0 +1,108 @@
+/* ===== BODY & WRAPPER ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding-top: 30px;
+}
+
+.page-wrapper {
+    text-align: center;
+}
+
+/* ===== WHEEL WRAPPER ===== */
+.wheel-wrapper {
+    position: relative;
+    width: 500px;
+    height: 500px;
+    margin: auto;
+}
+
+/* ===== CANVAS ROATĂ ===== */
+canvas {
+    border-radius: 50%;
+    box-shadow: 0 0 40px rgba(229,25,33,0.5);
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+/* ===== LOGO CENTRU (FIXAT, FĂRĂ CERC EXTRA) ===== */
+.logo-centru {
+    position: absolute;
+    width: 110px;  /* mărit de la 70px */
+    height: auto;  /* păstrează proporția corectă */
+    top: 49%;
+    left: 51%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 3;
+
+    box-shadow: none;
+    border-radius: 0;
+    background: transparent;
+}
+
+/* ===== LOGO SUS (POZIȚIE TITLU, RIDICAT CORECT) ===== */
+.logo-sus {
+    position: absolute !important;
+    width: 110px !important;
+    height: auto !important;
+    top: -130px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    z-index: 999 !important;
+}
+
+/* ===== POINTER TRIUNGHI ===== */
+.pointer {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 20px solid transparent;
+    border-right: 20px solid transparent;
+    border-top: 40px solid #FFD700;
+    filter: drop-shadow(0 0 6px gold);
+    z-index: 4;
+    animation: pointerGlow 1.5s infinite alternate;
+}
+
+/* ===== EFECT POINTER ===== */
+@keyframes pointerGlow {
+    0% { filter: drop-shadow(0 0 6px gold); }
+    100% { filter: drop-shadow(0 0 16px gold); }
+}
+
+/* ===== BUTTON ===== */
+button {
+    background: #E51921;
+    border: none;
+    padding: 14px 28px;
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+    border-radius: 6px;
+    margin-top: 15px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #c9151c;
+}
+
+/* ===== RESULT TEXT ===== */
+#result {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    min-height: 30px;
+}

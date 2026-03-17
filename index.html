@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr.Paco Wheel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page-wrapper">
+
+    <div class="wheel-container">
+
+        <!-- Logo sus în loc de text -->
+        <img src="Photo/logo.png" alt="Logo paco" class="logo-paco">
+
+        <div class="wheel-wrapper">
+            <!-- Canvas roată -->
+            <canvas id="wheelCanvas" width="500" height="500"></canvas>
+
+            <!-- Logo centru roată -->
+            <img src="Photo/logoorig.png" alt="Logo centru" class="logo-centru">
+
+            <!-- Pointer triunghi aurit -->
+            <div class="pointer"></div>
+        </div>
+
+        <button id="spinBtn">ÎNVÂRTE ROATA</button>
+        <div id="result"></div>
+    </div>
+
+</div>
+
+<script src="wheel.js"></script>
+</body>
+</html>
